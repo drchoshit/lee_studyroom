@@ -1,0 +1,12 @@
+{
+  "name": "leesunsaeng-studyroom-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "이선생 스터디룸 - PG 심사용 임시 홈페이지 (정적 사이트)",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
